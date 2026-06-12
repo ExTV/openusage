@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "version": "0.0.1",
+  "entry": "plugin.js",
+  "icon": "icon.svg",
+  "brandColor": "#6467F2",
+  "links": [
+    { "label": "Credits", "url": "https://openrouter.ai/credits" },
+    { "label": "Activity", "url": "https://openrouter.ai/activity" }
+  ],
+  "lines": [
+    { "type": "progress", "label": "Credits", "scope": "overview", "primaryOrder": 1 },
+    { "type": "text", "label": "Spent", "scope": "overview", "primaryOrder": 2 },
+    { "type": "text", "label": "Remaining", "scope": "detail" },
+    { "type": "progress", "label": "Key limit", "scope": "detail" },
+    { "type": "badge", "label": "Tier", "scope": "detail" },
+    { "type": "text", "label": "Key", "scope": "detail" }
+  ]
+}
